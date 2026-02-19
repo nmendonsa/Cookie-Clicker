@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Clicker</title>
+    <link rel="stylesheet" href="./index.css" />
+    
+</head>
+
+<body>
+
+    <h1>Cookie Clicker</h1>
+    <p id="stats">Cookies: <span id="cookieCount">0</span></p>
+    
+    <img id="cookie" src="cookie-classic.jpg" alt="Cookie">
+    
+    <div>
+        <button class="upgrade" onclick="buyUpgrade()"> Buy Auto Clicker (+1 Cookies) Cost: <span id="upgradeCost">10</span></button>
+    </div>
+
+    <div id="colorShop">
+        <h2>Cookie Colors</h2>
+        <button class="colorButton" data-color="classic" onclick="buyColor('classic')">
+            Classic - <span id="classicStatus">Owned</span>
+        </button>
+        <button class="colorButton" data-color="chocolate" onclick="buyColor('chocolate')">
+            Chocolate - <span id="chocolateStatus">Cost: 50</span>
+        </button>
+        <button class="colorButton" data-color="golden" onclick="buyColor('golden')">
+            Golden - <span id="goldenStatus">Cost: 200</span>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
